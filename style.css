@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    /* surface colors */
+    --surface-color: #F0E8C2;
+    --background-color: #573824;
+    
+    /* text colors */
+    --text-color-primary: #291B1A;
+    --text-color-secondary: #573A37;
+    --text-color-on-bg: #F0E8C2;
+    
+    /* font-family */
+    --primary-font: "Alice", serif;
+
+    line-height: 150%;
+
+}
+
+
+body{
+    background-image: url("/assets/bg-image.jpg");
+    background-size: cover;
+    font-family: var(--primary-font);
+}
+
+#page{
+    box-sizing: border-box;
+    border-radius: 24px;
+    padding: 24px;
+    background-color: var(--surface-color);
+    width: 800px;
+    margin: 48px auto 28px;
+    padding: 24px;
+}
+
+#page h1{
+    font-size: 40px;
+    line-height: 140%;
+    font-weight: normal;
+    color: var(--text-color-primary);
+}
+
+#page h2{
+    font-size: 24px;
+    line-height: 150%;
+    font-weight: normal;
+    color: var(--text-color-primary);
+}
+
+#page p{
+    font-size: 16px;
+    line-height: 140%;
+    font-weight: normal;
+    color: var(--text-color-secondary);
+}
+
+#page ul{
+    color: var(--text-color-secondary);
+    padding-left: 24px;
+    font-size: 16px;
+    line-height: 150%;
+}
+
+main{
+    padding: 24px;
+}
+
+#about{
+    margin-bottom: 24px;
+
+     p + p{
+        margin-top: 12px;
+    }
+}
+
+
+#items{
+    margin-bottom: 24px;
+
+    h2{
+        margin-bottom: 4px;
+    }
+}
+
+#preparation{
+        h2{
+        margin-bottom: 4px;
+    }
+}
+
+footer{
+    color: var(--text-color-on-bg);
+    text-align: center;
+    
+    img{
+        vertical-align: middle;
+    }
+
+    margin-bottom: 48px;
+}
